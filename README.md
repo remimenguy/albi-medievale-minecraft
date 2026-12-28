@@ -4,7 +4,7 @@
 
 La cité épiscopale d'Albi (Tarn) telle qu'elle pouvait être vers 1500 : cathédrale Sainte-Cécile, palais de la Berbie, Pont-Vieux, enceinte, maisons, échoppes et campagne. Un bloc vaut un mètre.
 
-Aucun bloc n'a été posé à la main par ce dépôt : **la carte est un programme**. Il lit le relief LiDAR et le cadastre de l'IGN, en tire une ville médiévale plausible, y construit les monuments d'après les plans et les études, puis écrit un monde Minecraft Java. La construction complète prend environ une minute sur un Mac récent.
+Aucun bloc n'a été posé à la main par ce dépôt : **la carte est un programme**. Il lit le relief LiDAR et le cadastre de l'IGN, en tire une ville médiévale plausible, y construit les monuments d'après les plans et les études, puis écrit un monde Minecraft Java. La construction complète prend un peu plus d'une minute sur un Mac récent.
 
 *[English summary below](#english-summary).*
 
