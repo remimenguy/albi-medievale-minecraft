@@ -1,0 +1,6 @@
+travail/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+*.class

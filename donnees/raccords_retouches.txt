@@ -1,0 +1,4 @@
+F 611 84 130 minecraft:glass_pane Block{minecraft:glass_pane}[east=true,north=true,south=true,waterlogged=false,west=false]
+F 579 81 193 minecraft:spruce_fence_gate Block{minecraft:spruce_fence_gate}[facing=east,in_wall=false,open=false,powered=false]
+F 322 86 257 minecraft:iron_bars Block{minecraft:iron_bars}[east=true,north=false,south=true,waterlogged=false,west=true]
+F 409 85 251 minecraft:spruce_fence Block{minecraft:spruce_fence}[east=false,north=false,south=true,waterlogged=false,west=true]
