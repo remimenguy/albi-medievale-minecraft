@@ -80,8 +80,7 @@ flowchart LR
   D --> E
   H["Plans anciens,<br>études, photos"] --> F["Monuments"] --> E
   D --> G["1 547 maisons"] --> E
-  E --> I["Vie des rues"] --> J["Campagne<br>autour"] --> K["Monde Minecraft"]
-  K --> L["Retouches :<br>porte, pont, rive droite"] --> M["Contrôles avec<br>le code du jeu"]
+  E --> I["Vie des rues<br>et campagne"] --> K["Monde Minecraft<br>puis retouches"] --> M["Contrôles avec<br>le code du jeu"]
 ```
 
 - **[Conception](docs/CONCEPTION.md)** : les partis pris, les quatre versions, ce qui a raté et ce qu'on en a tiré.
