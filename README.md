@@ -73,7 +73,7 @@ Le projet a été construit et testé sur macOS. Les chemins de Linux et de Wind
 ## Comment ça marche
 
 ```mermaid
-flowchart LR
+flowchart TB
   A["Relief LiDAR HD<br>et rivière (IGN)"] --> C["Sol nivelé<br>rues, berges, fossés"]
   B["Cadastre et<br>bâtiments (IGN)"] --> D["Lots médiévaux<br>rues et venelles"]
   C --> E["Ville en mémoire"]
